@@ -5,7 +5,8 @@ _Sorry, this is private_
 
 # 2. Dự án tham khảo
 
-- [Practical Recommender Systems](https://github.com/practical-recommender-systems/moviegeek)
+- [[GitHub Repository] Practical Recommender Systems - moviegeek](https://github.com/practical-recommender-systems/moviegeek)
+- [[Books] Practical Recommender Systems](https://www.oreilly.com/library/view/practical-recommender-systems/9781617292705/)
 
 # 3. Design pattern
 

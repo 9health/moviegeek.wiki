@@ -1,6 +1,8 @@
 
 # 1. Lý do
 
+_Sorry, this is private_
+
 # 2. Dự án tham khảo
 
 - [Practical Recommender Systems](https://github.com/practical-recommender-systems/moviegeek)

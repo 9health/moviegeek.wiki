@@ -1,7 +1,7 @@
 
 # 1. Lý do
 
-_Sorry, this is private_
+_Sorry, this is private._
 
 # 2. Dự án tham khảo
 

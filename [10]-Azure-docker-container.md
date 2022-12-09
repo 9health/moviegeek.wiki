@@ -45,7 +45,7 @@ From the [first page](https://azure.microsoft.com/pricing/free-services/), in pr
 - 12-month free Azure services
 - Always free Azure services
 
-The (second page)[https://azure.microsoft.com/free/free-account-faq/] lists the details number with each service.
+The [second page](https://azure.microsoft.com/free/free-account-faq/) lists the details number with each service.
 
 Azure service | Description | Type | Free monthly amount | Free period
 -- | -- | -- | -- | --

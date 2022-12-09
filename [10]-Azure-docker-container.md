@@ -38,7 +38,7 @@ Search with this keyword on Google: `Azure free`
 
 # 3. First Analysis
 
-# 3.1 Pricing
+## 3.1 Pricing
 
 From the [first page](https://azure.microsoft.com/pricing/free-services/), in pricing results there are 2 group of free services
 
@@ -53,7 +53,7 @@ Azure service | Description | Type | Free monthly amount | Free period
 [Container Registry](https://azure.microsoft.com/products/container-registry/) | Store and manage container images across all types of Azure deployments. | Containers | 1 Standard tier registry with 100 GB storage and 10 webhooks | 12 months
 [App Service](https://azure.microsoft.com/en-us/products/app-service/) | Quickly create powerful apps for any platform or device using your choice of tools including Node.js and PHP. | Compute | 10 web, mobile, or API apps with 1 GB storage 1 hour per day | Always
 
-# 3.2 Deploy docker on Azure
+## 3.2 Deploy docker on Azure
 
 After looking [fourth](https://learn.microsoft.com/samples/azure/azure-quickstart-templates/docker-simple-on-ubuntu/) and [fifth](https://learn.microsoft.com/azure/app-service/tutorial-python-postgresql-app) pages in Azure docker search results, the author found that this tutorial used these two Azure services:
 - [Azure App Service](https://learn.microsoft.com/azure/app-service/overview#app-service-on-linux)
@@ -64,7 +64,7 @@ Why is docker deployment on Windows very easy but it is really complicated in th
 
 # 4. Azure Container Search
 
-# 4.1 Search Results
+## 4.1 Search Results
 
 1. https://azure.microsoft.com/products/container-apps/
 2. https://learn.microsoft.com/azure/container-apps/
@@ -80,7 +80,7 @@ However, it doesn't require Azure App Service or Azure Database. This looks good
 
 # 6. Compare Azure App Service and Azure Container Service
 
-# 6.1 Search Results
+## 6.1 Search Results
 
 1. https://stackshare.io/stackups/azure-app-service-vs-azure-container-service
 2. https://medium.com/microsoftazure/app-services-aci-container-apps-aks-which-one-is-right-for-my-app-e77fc3501fe. Click [here](http://webcache.googleusercontent.com/search?client=safari&rls=en&q=cache%3Ahttps%3A%2F%2Fmedium.com%2Fmicrosoftazure%2Fapp-services-aci-container-apps-aks-which-one-is-right-for-my-app-e77fc3501fe&ie=UTF-8&oe=UTF-8) to view cached version.

@@ -7,6 +7,7 @@ _Sorry, this is private._
 
 - [[GitHub Repository] Practical Recommender Systems - moviegeek](https://github.com/practical-recommender-systems/moviegeek)
 - [[Books] Practical Recommender Systems](https://www.oreilly.com/library/view/practical-recommender-systems/9781617292705/)
+- Spotify recommendation algorithm
 
 # 3. Design pattern
 

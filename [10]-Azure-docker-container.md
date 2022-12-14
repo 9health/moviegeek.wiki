@@ -71,7 +71,12 @@ Why is docker deployment on Windows very easy but it is really complicated in th
 3. https://learn.microsoft.com/azure/container-apps/overview
 4. https://learn.microsoft.com/azure/container-apps/get-started
 5. https://learn.microsoft.com/azure/container-apps/communicate-between-microservices
-6. https://learn.microsoft.com/training/modules/intro-to-docker-containers/
+
+## 4.2 Free training from Microsoft
+
+1. [Build a containerized web application with Docker](https://go.microsoft.com/fwlink/?linkid=2105288)
+2. [Build and store container images with Azure Container Registry](https://go.microsoft.com/fwlink/?linkid=2105088)
+3. [Run Docker containers with Azure Container Instances](https://go.microsoft.com/fwlink/?linkid=2105292)
 
 # 5. Second Analysis
 

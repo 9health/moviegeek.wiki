@@ -71,6 +71,30 @@ screen -r
 # 6. Kiểm tra
 ## 6.1 OS
 ```
+Welcome to Ubuntu 18.04.6 LTS (GNU/Linux 5.4.0-1098-azure x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+  System information as of Thu Dec 15 04:59:23 UTC 2022
+
+  System load:  0.09              Processes:           115
+  Usage of /:   4.7% of 61.84GB   Users logged in:     0
+  Memory usage: 38%               IP address for eth0: 10.0.0.4
+  Swap usage:   0%
+
+ * Strictly confined Kubernetes makes edge and IoT secure. Learn how MicroK8s
+   just raised the bar for easy, resilient and secure K8s cluster deployment.
+
+   https://ubuntu.com/engage/secure-kubernetes-at-the-edge
+
+0 updates can be applied immediately.
+
+New release '20.04.5 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+```
+```
 ninehealth@LinuxVM15:~$ uname -a
 Linux LinuxVM15 5.4.0-1098-azure #104~18.04.2-Ubuntu SMP Tue Nov 29 12:13:35 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
 ```

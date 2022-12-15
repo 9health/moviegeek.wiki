@@ -130,8 +130,26 @@ deactivate
 
 http://ninehealth.westus.cloudapp.azure.com:8080
 
-## 6.2 RAM
-T.B.U.
+## 6.2 CPU & RAM
+- Còn trống (free) khoảng `600 MB` RAM tương ứng `60%` RAM.
+- Khi load trang web CPU lên khoảng `5%-6%`
+
+```
+top - 19:45:58 up 5 min,  5 users,  load average: 0.08, 0.13, 0.08
+Tasks: 112 total,   1 running,  63 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.3 us,  1.0 sy,  0.0 ni, 94.4 id,  0.0 wa,  0.0 hi,  0.3 si,  0.0 st
+KiB Mem :   934808 total,   277108 free,   309516 used,   348184 buff/cache
+KiB Swap:        0 total,        0 free,        0 used.   480772 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S %CPU %MEM     TIME+ COMMAND     
+ 1542 ninehea+  20   0 1055172 139516  36804 S  5.3 14.9   0:09.58 python3     
+  982 root      20   0   79548  21444   8984 S  0.3  2.3   0:00.22 python3     
+ 1023 root      20   0  460576  29108   9972 S  0.3  3.1   0:00.97 python3     
+    1 root      20   0  159728   9068   6760 S  0.0  1.0   0:02.90 systemd     
+    2 root      20   0       0      0      0 S  0.0  0.0   0:00.00 kthreadd    
+    3 root       0 -20       0      0      0 I  0.0  0.0   0:00.00 rcu_gp      
+    4 root       0 -20       0      0      0 I  0.0  0.0   0:00.00 rcu_par_gp  
+```
 
 ## 6.3 Độ trễ khi vào website
 

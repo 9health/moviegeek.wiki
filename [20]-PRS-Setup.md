@@ -58,6 +58,10 @@ Chạy thử PRS xem kết quả ra như thế nào
 
 # 5. Cách làm
 ## 5.1 Đăng ký API tại The Movie Database
+- Dăng ký tài khoản tại trang web sau
+  - [Sign Up — The Movie Database (TMDB)](https://www.themoviedb.org/signup)
+- Tạo API ở link sau
+  - https://www.themoviedb.org/settings/api
 ## 5.2 Cài Linux packages
 ## 5.3 Sử dụng branch 20221215_ubuntu_18_04_mod
 ## 5.4 Tạo môi trường Python ảo
@@ -69,6 +73,7 @@ Chạy thử PRS xem kết quả ra như thế nào
 ## 6.2 Độ trễ khi vào website
 ## 6.3 Lỗi (Error) ở `stdout`
 # 7. Lưu ý
-## 7.1 Cách kiểm tra môi trường Python ảo
+## 7.1 Cách sử dụng môi trường Python ảo
+## 7.2 Về lựa chọn API trên TMDB
 # 8. Lịch sử
 2022/Dec/15: Tạo mới

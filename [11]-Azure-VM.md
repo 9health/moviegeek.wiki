@@ -11,6 +11,7 @@ Trong Azure free services trong 12 tháng còn có 1 máy ảo Linux B1s chưa d
 - [az vm | Microsoft Learn](https://learn.microsoft.com/cli/azure/vm?view=azure-cli-latest)
 - [Azure Linux virtual machine tutorials](https://learn.microsoft.com/azure/virtual-machines/linux/tutorial-manage-vm)
 - [Overview of Azure Cloud Shell - Microsoft Learn](https://learn.microsoft.com/azure/cloud-shell/overview)
+- [What is the Python 3 equivalent of "python -m SimpleHTTPServer"](https://stackoverflow.com/questions/7943751/what-is-the-python-3-equivalent-of-python-m-simplehttpserver)
 
 # 3. Mục tiêu
 - Chung
@@ -119,10 +120,35 @@ KiB Swap:        0 total,        0 free,        0 used.   643540 avail Mem
     3 root       0 -20       0      0      0 I  0.0  0.0   0:00.00 rcu_gp      
     4 root       0 -20       0      0      0 I  0.0  0.0   0:00.00 rcu_par_gp  
 ```
+```
+cat /proc/meminfo
 
+T.B.U.
+```
 ## 6.3 Độ trễ khi ping
+```
+ninehealth@LinuxVM15:~$ ping akanet.ddns.net -c 4
+PING akanet.ddns.net (118.68.118.34) 56(84) bytes of data.
+64 bytes from 118.68.118.34 (118.68.118.34): icmp_seq=1 ttl=45 time=169 ms
+64 bytes from 118.68.118.34 (118.68.118.34): icmp_seq=2 ttl=45 time=168 ms
+64 bytes from 118.68.118.34 (118.68.118.34): icmp_seq=3 ttl=45 time=168 ms
+64 bytes from 118.68.118.34 (118.68.118.34): icmp_seq=4 ttl=45 time=169 ms
+
+--- akanet.ddns.net ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3004ms
+rtt min/avg/max/mdev = 168.562/168.977/169.254/0.491 ms
+```
 ## 6.4 Port
+```
+python3 -m http.server 8080
+```
+
+Go to this URL to check Python HTTP server
+
+http://ninehealth.westus.cloudapp.azure.com:8080
+
 ## 6.5 Giá
+
 # 7. Lưu ý
 ## 7.1 Về Azure Cloud Shell price
 ## 7.2 Về lưu lại session hoạt động

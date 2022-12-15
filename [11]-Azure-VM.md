@@ -69,7 +69,8 @@ screen -r
 ```
 # 6. Kiểm tra
 ## 6.1 CPU
-```$ cat /proc/cpuinfo 
+```
+$ cat /proc/cpuinfo 
 processor	: 0
 vendor_id	: GenuineIntel
 cpu family	: 6

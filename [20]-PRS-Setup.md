@@ -51,6 +51,7 @@ Chạy thử PRS xem kết quả ra như thế nào
 - Do không sử dụng docker và tự cài trên Ubuntu 18.04 LTS.
 ## 4.2 Các packages bị thay đổi phiên bản
 - Do phiên bản Python không giống với phiên bản tác giả dùng hay phiên bản ở docker.
+- Cần chỉnh sửa thì mới bật được PRS web app!
 ## 4.3 Vào trang web chậm
 - Do máy ảo (VM) đặt ở tận phía Tây nước Mỹ.
 ## 4.4 Không an toàn vì dùng `http`
@@ -186,6 +187,13 @@ Traceback (most recent call last):
 ModuleNotFoundError: No module named 'django'
 ```
 ## 7.2 Chỉnh sửa phiên bản Python packages
-
+```
+# numpy==1.22.2
+numpy==1.19.5
+# pandas==1.4.1
+pandas==1.1.5
+# scipy==1.8.0
+scipy==1.5.4
+```
 # 8. Lịch sử
 2022/Dec/15: Tạo mới

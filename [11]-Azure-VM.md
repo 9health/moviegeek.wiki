@@ -28,9 +28,9 @@ Trong Azure free services trong 12 tháng còn có 1 máy ảo Linux B1s chưa d
 - Khi dùng máy ảo mới biết hết bao nhiêu.
 - Dùng nhiều quá sẽ bị charge vào thẻ.
 # 5. Cách làm
-## 5.1 Command line
-- Mở Azure Cloud Shell
-  - https://shell.azure.com
+## 5.1 Tìm tên cho OS
+- Mở Azure Cloud Shell tại địa chỉ https://shell.azure.com
+## 5.2 Command line
 - Tạo Resource Group
 ```
 az group create --name VM_Resources_15 --location westus
@@ -50,8 +50,18 @@ az vm create \
     --admin-username ninehealth
     --generate-ssh-keys
 ```
-## 5.2 Mở port
-## 5.2 Đăng nhập
+## 5.3 Mở port
+- Vào trang web Azure
+- Vào đúng Resource Group
+- Vào máy ảo
+- Vào Networking trong mục Settings
+- Thêm port 80, 443, 8080 vào địa chỉ port cho phép nhận
+## 5.4 Đăng nhập
+- Từ Azure Cloud Shell download private key file dùng đăng nhập cho máy ảo.
+- Đăng nhập máy ảo với lệnh sau
+```
+ssh -i ~/.ssh/id_rsa_ninehealth_westus ninehealth@ninehealth.westus.cloudapp.azure.com
+```
 # 6. Kiểm tra
 ## 6.1 CPU
 ## 6.2 RAM
@@ -59,6 +69,7 @@ az vm create \
 ## 6.4 Port
 ## 6.5 Giá
 # 7. Lưu ý
-# 7.1 Về Azure Cloud Shell price
+## 7.1 Về Azure Cloud Shell price
+## 7.2 Về lưu lại SSH session
 # 8. Lịch sử
 - 2022/12/15: Tạo mới

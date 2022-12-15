@@ -122,6 +122,7 @@ deactivate
 ```
 # 6. Kiểm tra
 ## 6.1 RAM
+T.B.U.
 ## 6.2 Độ trễ khi vào website
 ## 6.3 Lỗi (Error) ở `stdout`
 # 7. Lưu ý

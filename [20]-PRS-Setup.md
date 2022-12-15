@@ -37,14 +37,19 @@ Chạy thử PRS xem kết quả ra như thế nào
 
 # 4. Rủi ro
 ## 4.1 Phiên bản Python không hợp
+- Do không sử dụng docker và tự cài trên Ubuntu 18.04 LTS.
 ## 4.2 Các packages bị thay đổi phiên bản
+- Do phiên bản Python không giống với phiên bản tác giả dùng hay phiên bản ở docker.
 ## 4.3 Vào trang web chậm
+- Do máy ảo (VM) đặt ở tận phía Tây nước Mỹ.
 ## 4.4 Không an toàn vì dùng `http`
+- Do PRS như vậy từ đầu
+
 # 5. Cách làm
 ## 5.1 Đăng ký API tại The Movie Database
 ## 5.2 Cài Linux packages
 ## 5.3 Sử dụng branch 20221215_ubuntu_18_04_mod
-## 5.4 Tạo môi trường ảo Python
+## 5.4 Tạo môi trường Python ảo
 ## 5.5 Tạo MovieGEEKS databases
 ## 5.6 Lấy dữ liệu the TMDB
 ## 5.7 Chạy web server
@@ -53,5 +58,6 @@ Chạy thử PRS xem kết quả ra như thế nào
 ## 6.2 Độ trễ khi vào website
 ## 6.3 Lỗi (Error) ở `stdout`
 # 7. Lưu ý
+## 7.1 Cách kiểm tra môi trường Python ảo
 # 8. Lịch sử
 2022/Dec/15: Tạo mới

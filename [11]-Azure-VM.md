@@ -62,6 +62,10 @@ az vm create \
 ```
 ssh -i ~/.ssh/id_rsa_ninehealth_westus ninehealth@ninehealth.westus.cloudapp.azure.com
 ```
+- Phục hồi session trước
+```
+screen -r
+```
 # 6. Kiểm tra
 ## 6.1 CPU
 ## 6.2 RAM
@@ -70,6 +74,6 @@ ssh -i ~/.ssh/id_rsa_ninehealth_westus ninehealth@ninehealth.westus.cloudapp.azu
 ## 6.5 Giá
 # 7. Lưu ý
 ## 7.1 Về Azure Cloud Shell price
-## 7.2 Về lưu lại SSH session
+## 7.2 Về lưu lại session hoạt động
 # 8. Lịch sử
 - 2022/12/15: Tạo mới

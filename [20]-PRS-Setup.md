@@ -64,6 +64,11 @@ Chạy thử PRS xem kết quả ra như thế nào
 - Tạo API ở link sau
   - https://www.themoviedb.org/settings/api
   - _Theo tác giả Wiki do sử dụng PRS web app để develop và học hỏi nên là đăng ký API loại `developer` okay!_
+- Vào repository và tạo file .prs với nội dung như sau
+  ```
+  {"themoviedb_apikey": "TheMovieDatabaseAPICopyHere32Chars"}
+  ```
+
 ## 5.2 Cài Ubuntu Linux packages
 ```
 sudo apt-get install python3-venv

@@ -99,14 +99,34 @@ python3 populate_moviegeek.py
 python3 populate_ratings.py
 ```
 2 jobs này chạy rất là lâu.
+
 - Lệnh thứ nhất hết tầm 1 tiếng 30 phút.
+![First command](https://github.com/9health/moviegeek/wiki/res/Screen_Recording_2022-12-14_at_10.14.45.mov)
+
+  https://github.com/9health/moviegeek/wiki/res/Screen_Recording_2022-12-14_at_10.14.45.mov
+
 - Lệnh thứ hai hết tầm 4 tiếng.
+![Second command](https://github.com/9health/moviegeek/wiki/res/Screen_Recording_2022-12-14_at_11.27.48.mov)
+
+  https://github.com/9health/moviegeek/wiki/res/Screen_Recording_2022-12-14_at_11.27.48.mov
+
+- Tốc độ mạng khoảng gần chục ```KB/s`!!!
 
 ## 5.7 Chạy web server
-## 5.7 Tắt web server
+```
+python3 manage.py runserver 0.0.0.0:8080
+```
+## 5.8 Tắt web server
+```
+Press Ctrl + C
+```
+## 5.9 Thoát khỏi môi trường Python ảo
+```
+deactivate
+```
 # 6. Kiểm tra
-## 6.2 Tốc độ mạng khi populate
 ## 6.1 RAM
+T.B.U.
 ## 6.2 Độ trễ khi vào website
 ## 6.3 Lỗi (Error) ở `stdout`
 # 7. Lưu ý

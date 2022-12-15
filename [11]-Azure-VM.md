@@ -148,6 +148,15 @@ Go to this URL to check Python HTTP server
 http://ninehealth.westus.cloudapp.azure.com:8080
 
 ## 6.5 Giá
+- Đợi khoảng 12 tiếng sau mới nên kiểm tra, sau 1-2 ngày lại kiểm tra tiếp
+- Vào trang `Cost and Management Billing`
+- Click `Download usage and prices`
+- Click `Prepare Azure usage file for December 2022`
+- Mở file .csv và làm các bước sau
+  - Filter hết tất cả cột
+  - Sort theo cột `date`
+  - Filter đúng cột `resource group` theo đúng Resource
+  - Kiểm tra giá ở cột `effectivePrice, quantity, costInBillingCurrency, costInPricingCurrency, costInUsd`
 
 # 7. Lưu ý
 ## 7.1 Về Azure Cloud Shell price

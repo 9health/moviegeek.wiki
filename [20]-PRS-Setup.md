@@ -62,18 +62,40 @@ Chạy thử PRS xem kết quả ra như thế nào
   - [Sign Up — The Movie Database (TMDB)](https://www.themoviedb.org/signup)
 - Tạo API ở link sau
   - https://www.themoviedb.org/settings/api
-## 5.2 Cài Linux packages
+## 5.2 Cài Ubuntu Linux packages
+```
+sudo apt-get install python3-venv
+sudo apt-get install build-essential
+sudo apt-get install python3.6-dev
+sudo apt-get install gcc libpq-dev -y
+sudo apt-get install python-dev  python-pip -y
+sudo apt-get install python3-dev python3-pip python3-venv python3-wheel -y
+sudo apt-get install vnstat -y
+```
+
 ## 5.3 Sử dụng branch 20221215_ubuntu_18_04_mod
+T.B.U.
+
 ## 5.4 Tạo môi trường Python ảo
+```
+python3 -m venv venv_3.6.9
+source venv_3.6.9/bin/activate
+python3 -m pip install wheel
+python -m pip install -r requirement.txt
+```
+
 ## 5.5 Tạo MovieGEEKS databases
 ## 5.6 Lấy dữ liệu the TMDB
 ## 5.7 Chạy web server
+## 5.7 Tắt web server
 # 6. Kiểm tra
+## 6.2 Tốc độ mạng khi populate
 ## 6.1 RAM
 ## 6.2 Độ trễ khi vào website
 ## 6.3 Lỗi (Error) ở `stdout`
 # 7. Lưu ý
 ## 7.1 Cách sử dụng môi trường Python ảo
 ## 7.2 Về lựa chọn API trên TMDB
+## 7.3 Chỉnh sửa phiên bản Python packages
 # 8. Lịch sử
 2022/Dec/15: Tạo mới

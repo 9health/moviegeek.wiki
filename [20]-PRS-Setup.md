@@ -110,7 +110,7 @@ python3 populate_ratings.py
 
   https://github.com/9health/moviegeek/wiki/res/Screen_Recording_2022-12-14_at_11.27.48.mov
 
-- Tốc độ mạng khoảng gần chục ```KB/s`!!!
+- Tốc độ mạng khoảng gần chục `KB/s`!!!
 
 ## 5.7 Chạy web server
 ```
@@ -125,12 +125,29 @@ Press Ctrl + C
 deactivate
 ```
 # 6. Kiểm tra
-## 6.1 RAM
+## 6.1 Link vào PRS web app
+
+http://ninehealth.westus.cloudapp.azure.com:8080
+
+## 6.2 RAM
 T.B.U.
-## 6.2 Độ trễ khi vào website
-## 6.3 Lỗi (Error) ở `stdout`
+
+## 6.3 Độ trễ khi vào website
+
+Khoảng `2-3 giây` để load home page
+
+![First image](https://github.com/9health/moviegeek/wiki/res/Screenshot_Network_Speed_20221215.heic)
+https://github.com/9health/moviegeek/wiki/res/Screenshot_Network_Speed_20221215.heic
+
+![Second image](https://github.com/9health/moviegeek/wiki/res/Screenshot_Network_Speed_20221215A.heic)
+https://github.com/9health/moviegeek/wiki/res/Screenshot_Network_Speed_20221215A.heic
+
+## 6.4 Lỗi (Error) ở `stdout`
+T.B.U
+
 # 7. Lưu ý
 ## 7.1 Cách sử dụng môi trường Python ảo
 ## 7.2 Chỉnh sửa phiên bản Python packages
+
 # 8. Lịch sử
 2022/Dec/15: Tạo mới

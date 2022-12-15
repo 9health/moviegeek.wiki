@@ -81,7 +81,10 @@ sudo apt-get install vnstat -y
 ```
 
 ## 5.3 Sử dụng branch 20221215_ubuntu_18_04_mod
-T.B.U.
+```
+git clone https://github.com/9health/moviegeek.git
+git checkout 20221215_ubuntu_18_04_mod
+```
 
 ## 5.4 Tạo môi trường Python ảo
 ```

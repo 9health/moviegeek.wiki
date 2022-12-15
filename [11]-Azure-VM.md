@@ -12,6 +12,7 @@ Trong Azure free services trong 12 tháng còn có 1 máy ảo Linux B1s chưa d
 - [Azure Linux virtual machine tutorials](https://learn.microsoft.com/azure/virtual-machines/linux/tutorial-manage-vm)
 - [Overview of Azure Cloud Shell - Microsoft Learn](https://learn.microsoft.com/azure/cloud-shell/overview)
 - [What is the Python 3 equivalent of "python -m SimpleHTTPServer"](https://stackoverflow.com/questions/7943751/what-is-the-python-3-equivalent-of-python-m-simplehttpserver)
+- [My Environment](https://gist.github.com/9health/85c2ae4a6f2ba445d2b37f9cf57579ba) on 9Health's Gist
 
 # 3. Cần đạt được
 - Chung
@@ -219,6 +220,12 @@ Shortcut keys
 - `Ctrl + 1: chuyển sang màn hình 1`
 - `Ctrl + 2: chuyển sang màn hình 2`
 - `Ctrl + a, d: thoạt khỏi screen`
-
+## 7.3 Việc sau khi cài máy ảo Linux
+- Cập nhật lên bản mới nhất tất cả các packages
+```
+sudo apt-get update
+sudo apt-get upgrade -y
+```
+- Cập nhật file setting cho Vim và screen như trong [#2](#2-tham-khảo)
 # 8. Lịch sử
 - 2022/12/15: Tạo mới

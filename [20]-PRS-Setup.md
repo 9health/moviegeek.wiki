@@ -62,6 +62,7 @@ Chạy thử PRS xem kết quả ra như thế nào
   - [Sign Up — The Movie Database (TMDB)](https://www.themoviedb.org/signup)
 - Tạo API ở link sau
   - https://www.themoviedb.org/settings/api
+  - _Theo tác giả Wiki do sử dụng PRS web app để develop và học hỏi nên là đăng ký API loại `developer` okay!_
 ## 5.2 Cài Ubuntu Linux packages
 ```
 sudo apt-get install python3-venv
@@ -85,7 +86,22 @@ python -m pip install -r requirement.txt
 ```
 
 ## 5.5 Tạo MovieGEEKS databases
+Theo tác giả có sử dụng option SQLite3 database đủ cho kế hoạch ban đầu nên không cần setup PostgreSQL nữa.
+
+```
+python3 manage.py makemigrations
+python3 manage.py migrate --run-syncdb
+```
+
 ## 5.6 Lấy dữ liệu the TMDB
+```
+python3 populate_moviegeek.py
+python3 populate_ratings.py
+```
+2 jobs này chạy rất là lâu.
+- Lệnh thứ nhất hết tầm 1 tiếng 30 phút.
+- Lệnh thứ hai hết tầm 4 tiếng.
+
 ## 5.7 Chạy web server
 ## 5.7 Tắt web server
 # 6. Kiểm tra
@@ -95,7 +111,6 @@ python -m pip install -r requirement.txt
 ## 6.3 Lỗi (Error) ở `stdout`
 # 7. Lưu ý
 ## 7.1 Cách sử dụng môi trường Python ảo
-## 7.2 Về lựa chọn API trên TMDB
-## 7.3 Chỉnh sửa phiên bản Python packages
+## 7.2 Chỉnh sửa phiên bản Python packages
 # 8. Lịch sử
 2022/Dec/15: Tạo mới

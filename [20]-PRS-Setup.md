@@ -1,6 +1,12 @@
 # 1. Lý do
+
+Chạy thử PRS xem kết quả ra như thế nào
+
 # 2. Tham khảo
 # 3. Cần đạt được
+- PRS web app chạy được và chạy đúng với máy ảo Linux B1s trên Azure và không phát sinh chi phí trừ vào thẻ tín dụng.
+- Vào được 24 giờ trong 365 ngày.
+
 # 4. Rủi ro
 ## 4.1 Phiên bản Python không hợp
 ## 4.2 Các packages bị thay đổi phiên bản

@@ -3,6 +3,34 @@
 Chạy thử PRS xem kết quả ra như thế nào
 
 # 2. Tham khảo
+# 2.1 Chung
+1. README.md tại https://github.com/9health/moviegeek
+2. [Python Virtual Environments: A Primer](https://realpython.com/python-virtual-environments-a-primer/)
+3. [Understanding Python virtual environments using venv and virtualenv](https://medium.com/@sukul.teradata/understanding-python-virtual-environments-using-venv-and-virtualenv-283f37d24b13). Bản [cache] trên Google ở [đây](https://webcache.googleusercontent.com/search?q=cache:Td2--dII3gEJ:https://medium.com/%40sukul.teradata/understanding-python-virtual-environments-using-venv-and-virtualenv-283f37d24b13&cd=1&hl=en&ct=clnk&gl=vn&client=safari).
+4. [Can I add comments to a pip requirements file? - Stack Overflow](https://stackoverflow.com/questions/9159757/can-i-add-comments-to-a-pip-requirements-file)
+5. [Error "Import Error: No module named numpy" on Windows](https://stackoverflow.com/questions/7818811/error-import-error-no-module-named-numpy-on-windows)
+6. [How to install development tools on an unmanaged server](https://www.a2hosting.com/kb/developer-corner/testing-and-development/installing-development-tools-on-an-unmanaged-server)
+7. [Python.h: No such file or directory - Stack Overflow](https://stackoverflow.com/questions/11041299/python-h-no-such-file-or-directory)
+8. [Why is python setup.py saying invalid command 'bdist_wheel' on Travis CI?](https://stackoverflow.com/questions/34819221/why-is-python-setup-py-saying-invalid-command-bdist-wheel-on-travis-ci)
+
+## 2.2 Về pyLDAVis
+1. [pyLDAvis 2.1.2 documentation](https://pyldavis.readthedocs.io/en/latest/readme.html)
+2. [LDAvis - R package for interactive topic model visualization.](https://github.com/cpsievert/LDAvis)
+3. [Visualizing Topic Models - Speaker Deck](https://speakerdeck.com/bmabey/visualizing-topic-models)
+4. [Topic Model Visualization using pyLDAvis](https://towardsdatascience.com/topic-model-visualization-using-pyldavis-fecd7c18fbf6). Bản cached trên Google ở [đây](https://webcache.googleusercontent.com/search?q=cache:M9dwhv0ZND0J:https://towardsdatascience.com/topic-model-visualization-using-pyldavis-fecd7c18fbf6&cd=3&hl=en&ct=clnk&gl=vn&client=safari).
+5. [Visualization Techniques for Assessing Textual Topic Models](http://vis.stanford.edu/papers/termite)
+6. [Topic model - Wikipedia](https://en.wikipedia.org/wiki/Topic_model)
+
+## 2.3 Về đo tốc độ mạng
+1. [grep current rx and tx speed - LinuxQuestions.org](https://www.linuxquestions.org/questions/linux-networking-3/grep-current-rx-and-tx-speed-619234/)
+2. [vnStat - a network traffic monitor for Linux and BSD - Humdi.net](https://humdi.net/vnstat/)
+
+## 2.4 Về Python web server
+1. [Invalid http_host header - python - Stack Overflow](https://stackoverflow.com/questions/40582423/invalid-http-host-header)
+2. [python - manage.py runserver - Stack Overflow](https://stackoverflow.com/questions/5768797/manage-py-runserver)
+3. [Save Screen (program) output to a file - logging - Stack Overflow](https://stackoverflow.com/questions/14208001/save-screen-program-output-to-a-file)
+4. [Copying the GNU screen scrollback buffer to a file (extended hardcopy)](https://stackoverflow.com/questions/4807474/copying-the-gnu-screen-scrollback-buffer-to-a-file-extended-hardcopy)
+
 # 3. Cần đạt được
 - PRS web app chạy được và chạy đúng với máy ảo Linux B1s trên Azure và không phát sinh chi phí trừ vào thẻ tín dụng.
 - Vào được 24 giờ trong 365 ngày.

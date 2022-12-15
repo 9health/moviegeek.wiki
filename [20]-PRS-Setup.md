@@ -147,6 +147,44 @@ T.B.U
 
 # 7. Lưu ý
 ## 7.1 Cách sử dụng môi trường Python ảo
+```
+$ python3 -m venv venv_3.6.9
+
+$ source venv_3.6.9/bin/activate
+
+$ python3 -m pip install django
+
+$ python 3
+
+>>> import django
+>>> help(django)
+
+Help on package django:
+
+NAME
+    django
+
+PACKAGE CONTENTS
+    __main__
+    apps (package)
+    conf (package)
+    contrib (package)
+    core (package)
+    db (package)
+    dispatch (package)
+    forms (package)
+
+$ deactivate
+
+# Check Python global environment
+
+$ python3
+
+>>> import django
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ModuleNotFoundError: No module named 'django'
+```
 ## 7.2 Chỉnh sửa phiên bản Python packages
 
 # 8. Lịch sử

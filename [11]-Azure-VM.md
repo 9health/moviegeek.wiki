@@ -69,7 +69,12 @@ ssh -i ~/.ssh/id_rsa_ninehealth_westus ninehealth@ninehealth.westus.cloudapp.azu
 screen -r
 ```
 # 6. Kiểm tra
-## 6.1 CPU
+## 6.1 OS
+```
+ninehealth@LinuxVM15:~$ uname -a
+Linux LinuxVM15 5.4.0-1098-azure #104~18.04.2-Ubuntu SMP Tue Nov 29 12:13:35 UTC 2022 x86_64 x86_64 x86_64 GNU/Linux
+```
+## 6.2 CPU
 ```
 $ cat /proc/cpuinfo
 
@@ -100,7 +105,7 @@ cache_alignment	: 64
 address sizes	: 46 bits physical, 48 bits virtual
 power management:
 ```
-## 6.2 RAM
+## 6.3 RAM
 
 640 MB free sau khi reboot máy ảo
 
@@ -125,7 +130,7 @@ cat /proc/meminfo
 
 T.B.U.
 ```
-## 6.3 Độ trễ khi ping
+## 6.4 Độ trễ khi ping
 ```
 ninehealth@LinuxVM15:~$ ping akanet.ddns.net -c 4
 PING akanet.ddns.net (118.68.118.34) 56(84) bytes of data.
@@ -138,7 +143,7 @@ PING akanet.ddns.net (118.68.118.34) 56(84) bytes of data.
 4 packets transmitted, 4 received, 0% packet loss, time 3004ms
 rtt min/avg/max/mdev = 168.562/168.977/169.254/0.491 ms
 ```
-## 6.4 Port
+## 6.5 Port
 ```
 python3 -m http.server 8080
 ```
@@ -147,7 +152,7 @@ Go to this URL to check Python HTTP server
 
 http://ninehealth.westus.cloudapp.azure.com:8080
 
-## 6.5 Giá
+## 6.6 Giá
 - Đợi khoảng 12 tiếng sau mới nên kiểm tra, sau 1-2 ngày lại kiểm tra tiếp
 - Vào trang `Cost and Management Billing`
 - Click `Download usage and prices`
@@ -159,7 +164,20 @@ http://ninehealth.westus.cloudapp.azure.com:8080
   - Kiểm tra giá ở cột `effectivePrice, quantity, costInBillingCurrency, costInPricingCurrency, costInUsd`
 
 # 7. Lưu ý
-## 7.1 Về Azure Cloud Shell price
+## 7.1 Về Azure Cloud Shell
+Khi tạo Azure Cloud Shell thì cần thêm 1 ổ đĩa `5GB` đặt ở Azure Files lưu `Home` folder của mình.
+- https://azure.microsoft.com/en-us/pricing/details/cloud-shell/#Pricing
+
+Trong Azure free services cho 12 tháng thì sẽ được `100GB` nên dùng ổ đĩa trên không phát sinh chi phí!
 ## 7.2 Về lưu lại session hoạt động
+
+Dùng `screen` hoặc `tmux` để lưu lại session hoạt động các thứ dễ hơn
+
+Shortcut keys
+- `Ctrl + a: chuyển giữa 2 màn hình`
+- `Ctrl + 1: chuyển sang màn hình 1`
+- `Ctrl + 2: chuyển sang màn hình 2`
+- `Ctrl + a, d: thoạt khỏi screen`
+
 # 8. Lịch sử
 - 2022/12/15: Tạo mới

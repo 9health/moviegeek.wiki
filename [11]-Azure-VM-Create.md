@@ -230,8 +230,6 @@ DirectMap2M:      962560 kB
 DirectMap1G:           0 kB
 ```
 
-T.B.U.
-```
 ## 6.4 Độ trễ khi ping
 ```
 ninehealth@LinuxVM15:~$ ping akanet.ddns.net -c 4
@@ -245,6 +243,7 @@ PING akanet.ddns.net (118.68.118.34) 56(84) bytes of data.
 4 packets transmitted, 4 received, 0% packet loss, time 3004ms
 rtt min/avg/max/mdev = 168.562/168.977/169.254/0.491 ms
 ```
+
 ## 6.5 Port
 ```
 python3 -m http.server 8080

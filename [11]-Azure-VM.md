@@ -55,7 +55,7 @@ az vm create \
 - Vào đúng Resource Group
 - Vào máy ảo
 - Vào Networking trong mục Settings
-- Thêm port 80, 443, 8080 vào địa chỉ port cho phép nhận
+- Thêm port `80`, `443`, `8080` vào địa chỉ port cho phép nhận
 ## 5.4 Đăng nhập
 - Từ Azure Cloud Shell download private key file dùng đăng nhập cho máy ảo.
 - Đăng nhập máy ảo với lệnh sau

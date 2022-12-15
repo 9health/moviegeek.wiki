@@ -82,11 +82,11 @@ Welcome to Ubuntu 18.04.6 LTS (GNU/Linux 5.4.0-1098-azure x86_64)
  * Management:     https://landscape.canonical.com
  * Support:        https://ubuntu.com/advantage
 
-  System information as of Thu Dec 15 04:59:23 UTC 2022
+  System information as of Thu Dec 15 19:42:29 +07 2022
 
-  System load:  0.09              Processes:           115
+  System load:  0.21              Processes:           113
   Usage of /:   4.7% of 61.84GB   Users logged in:     0
-  Memory usage: 38%               IP address for eth0: 10.0.0.4
+  Memory usage: 20%               IP address for eth0: 10.0.0.4
   Swap usage:   0%
 
  * Strictly confined Kubernetes makes edge and IoT secure. Learn how MicroK8s
@@ -171,8 +171,64 @@ KiB Swap:        0 total,        0 free,        0 used.   643540 avail Mem
     3 root       0 -20       0      0      0 I  0.0  0.0   0:00.00 rcu_gp      
     4 root       0 -20       0      0      0 I  0.0  0.0   0:00.00 rcu_par_gp  
 ```
+
 ```
-cat /proc/meminfo
+$ cat /proc/meminfo
+
+MemTotal:         934808 kB
+MemFree:          575484 kB
+MemAvailable:     645000 kB
+Buffers:           15136 kB
+Cached:           167512 kB
+SwapCached:            0 kB
+Active:           152828 kB
+Inactive:         101244 kB
+Active(anon):      71812 kB
+Inactive(anon):      312 kB
+Active(file):      81016 kB
+Inactive(file):   100932 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:                36 kB
+Writeback:             0 kB
+AnonPages:         71456 kB
+Mapped:            40668 kB
+Shmem:               708 kB
+KReclaimable:      27160 kB
+Slab:              62004 kB
+SReclaimable:      27160 kB
+SUnreclaim:        34844 kB
+KernelStack:        2092 kB
+PageTables:         4324 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:      467404 kB
+Committed_AS:     259164 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       25516 kB
+VmallocChunk:          0 kB
+Percpu:              544 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:      6144 kB
+ShmemHugePages:        0 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+CmaTotal:              0 kB
+CmaFree:               0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:       85952 kB
+DirectMap2M:      962560 kB
+DirectMap1G:           0 kB
+```
 
 T.B.U.
 ```

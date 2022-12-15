@@ -7,9 +7,17 @@
 ## 4.3 Vào trang web chậm
 ## 4.4 Không an toàn vì dùng `http`
 # 5. Cách làm
+## 5.1 Đăng ký API tại The Movie Database
+## 5.2 Cài Linux packages
+## 5.3 Sử dụng branch 20221215_ubuntu_18_04_mod
+## 5.4 Tạo môi trường ảo Python
+## 5.5 Tạo MovieGEEKS databases
+## 5.6 Lấy dữ liệu the TMDB
+## 5.7 Chạy web server
 # 6. Kiểm tra
 ## 6.1 RAM
 ## 6.2 Độ trễ khi vào website
+## 6.3 Lỗi (Error) ở `stdout`
 # 7. Lưu ý
 # 8. Lịch sử
 2022/Dec/15: Tạo mới

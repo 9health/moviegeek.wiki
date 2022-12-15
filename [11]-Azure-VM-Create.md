@@ -60,7 +60,11 @@ az vm create \
 - Vào Networking trong mục Settings
 - Thêm port `80`, `443`, `8080` vào địa chỉ port cho phép nhận
 ## 5.4 Đăng nhập
-- Từ Azure Cloud Shell download private key file dùng đăng nhập cho máy ảo.
+- Download private key file dùng đăng nhập cho máy ảo.
+  - Từ Azure Cloud Shell
+  - Từ OneDrive cho dự án (file `id_rsa_ninehealth_westus`)
+- Thay đổi permission cho file private key
+  - `chmod 400 ~/.ssh/id_rsa_ninehealth_westus`
 - Đăng nhập máy ảo với lệnh sau
 ```
 ssh -i ~/.ssh/id_rsa_ninehealth_westus ninehealth@ninehealth.westus.cloudapp.azure.com

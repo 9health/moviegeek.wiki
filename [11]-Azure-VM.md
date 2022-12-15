@@ -100,6 +100,26 @@ address sizes	: 46 bits physical, 48 bits virtual
 power management:
 ```
 ## 6.2 RAM
+
+640 MB free sau khi reboot máy ảo
+
+```
+$ top
+
+top - 02:26:30 up 4 min,  1 user,  load average: 0.01, 0.07, 0.04
+Tasks: 112 total,   1 running,  54 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.3 us,  0.0 sy,  0.0 ni, 99.3 id,  0.3 wa,  0.0 hi,  0.0 si,  0.0 st
+KiB Mem :   934808 total,   567028 free,   150348 used,   217432 buff/cache
+KiB Swap:        0 total,        0 free,        0 used.   643540 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S %CPU %MEM     TIME+ COMMAND     
+  959 root      20   0   79544  21520   9068 S  0.3  2.3   0:00.21 python3     
+    1 root      20   0  159704   8872   6564 S  0.0  0.9   0:02.98 systemd     
+    2 root      20   0       0      0      0 S  0.0  0.0   0:00.00 kthreadd    
+    3 root       0 -20       0      0      0 I  0.0  0.0   0:00.00 rcu_gp      
+    4 root       0 -20       0      0      0 I  0.0  0.0   0:00.00 rcu_par_gp  
+```
+
 ## 6.3 Độ trễ khi ping
 ## 6.4 Port
 ## 6.5 Giá

@@ -13,7 +13,7 @@ Trong Azure free services trong 12 tháng còn có 1 máy ảo Linux B1s chưa d
 - [Overview of Azure Cloud Shell - Microsoft Learn](https://learn.microsoft.com/azure/cloud-shell/overview)
 - [What is the Python 3 equivalent of "python -m SimpleHTTPServer"](https://stackoverflow.com/questions/7943751/what-is-the-python-3-equivalent-of-python-m-simplehttpserver)
 
-# 3. Mục tiêu
+# 3. Cần đạt được
 - Chung
   - Tạo được máy ảo Linux dùng được chạy PRS web app.
 - Giá

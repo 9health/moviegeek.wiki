@@ -25,4 +25,5 @@ _Sorry, this is private._
 
 # 8. Lịch sử thay đổi
 
+2022/Dec/07: Tạo mới wiki này.
 2022/Dec/16: Thêm thời gian đọc quyển PRS. Link tham khảo từ blog Machine Learning cơ bản.

@@ -280,5 +280,5 @@ pandas==1.1.5
 scipy==1.5.4
 ```
 # 8. Lịch sử
-2022/Dec/15: Tạo mới
-2022/Dec/21: Thêm phần thông tin RAM sau khi chạy web app phần 6.2
+- 2022/Dec/15: Tạo mới
+- 2022/Dec/21: Thêm phần thông tin RAM sau khi chạy web app phần 6.2

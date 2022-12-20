@@ -78,6 +78,7 @@ sudo apt-get install gcc libpq-dev -y
 sudo apt-get install python-dev  python-pip -y
 sudo apt-get install python3-dev python3-pip python3-venv python3-wheel -y
 sudo apt-get install vnstat -y
+sudo apt-get install sqlite3 -y
 ```
 
 ## 5.3 Sử dụng branch 20221215_ubuntu_18_04_mod
@@ -281,4 +282,4 @@ scipy==1.5.4
 ```
 # 8. Lịch sử
 - 2022/Dec/15: Tạo mới
-- 2022/Dec/21: Thêm phần thông tin RAM sau khi chạy web app phần 6.2
+- 2022/Dec/21: Thêm phần thông tin RAM sau khi chạy web app phần 6.2. Thêm package SQLite 3 phần 5.2

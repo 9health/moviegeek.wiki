@@ -159,6 +159,64 @@ KiB Swap:        0 total,        0 free,        0 used.   480772 avail Mem
     4 root       0 -20       0      0      0 I  0.0  0.0   0:00.00 rcu_par_gp  
 ```
 
+- Sau khi chạy web app vài phút, load 1 trang Home page
+```
+$ cat /proc/meminfo 
+
+MemTotal:         934808 kB
+MemFree:          225136 kB
+MemAvailable:     493728 kB
+Buffers:           26360 kB
+Cached:           350796 kB
+SwapCached:            0 kB
+Active:           411476 kB
+Inactive:         181004 kB
+Active(anon):     215724 kB
+Inactive(anon):      304 kB
+Active(file):     195752 kB
+Inactive(file):   180700 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:               488 kB
+Writeback:             0 kB
+AnonPages:        215332 kB
+Mapped:            76568 kB
+Shmem:               712 kB
+KReclaimable:      36300 kB
+Slab:              72132 kB
+SReclaimable:      36300 kB
+SUnreclaim:        35832 kB
+KernelStack:        2288 kB
+PageTables:         5820 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:      467404 kB
+Committed_AS:     474408 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       25580 kB
+VmallocChunk:          0 kB
+Percpu:              556 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:     53248 kB
+ShmemHugePages:        0 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+CmaTotal:              0 kB
+CmaFree:               0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:       75712 kB
+DirectMap2M:      972800 kB
+DirectMap1G:           0 kB
+```
 ## 6.3 Độ trễ khi vào website
 
 Khoảng `2-3 giây` để load home page
@@ -223,3 +281,4 @@ scipy==1.5.4
 ```
 # 8. Lịch sử
 2022/Dec/15: Tạo mới
+2022/Dec/21: Thêm phần thông tin RAM sau khi chạy web app phần 6.2

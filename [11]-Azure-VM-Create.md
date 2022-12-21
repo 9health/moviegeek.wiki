@@ -279,6 +279,10 @@ Shortcut keys
 - `Ctrl + 1: chuyển sang màn hình 1`
 - `Ctrl + 2: chuyển sang màn hình 2`
 - `Ctrl + a, d: thoạt khỏi screen`
+- `Ctrl + a, n: chuyển sang màn tiếp theo (next)`
+- `Ctrl + a, p: chuyển sang màn phía trước (previous)`
+- `Ctrl + a, [, Ctrl + b: xem log và tua lên phía trên (back)`
+- `Ctrl + a, [, Ctrl + f: xem log và tua lên xuống phía dưới (forward)`
 ## 7.3 Việc sau khi cài máy ảo Linux
 - Cập nhật lên bản mới nhất tất cả các packages
 ```
@@ -288,3 +292,4 @@ sudo apt-get upgrade -y
 - Cập nhật file setting cho Vim và screen như trong [#2](#2-tham-khảo)
 # 8. Lịch sử
 - 2022/12/15: Tạo mới
+- 2022/12/21: Cập nhật `screen` shortcut key ở phần 7.2

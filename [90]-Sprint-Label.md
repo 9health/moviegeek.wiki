@@ -11,7 +11,7 @@ Sử dụng label để filter xem issue hay task đấy hoàn thành ở Sprint
 | S1 | |
 | S2 | |
 | S3 | |
-| S4 | |
+| S4 | 2022/Dec/17 - 2022/Dec/31 |
 | S5 | 2023/Jan/01 - 2023/Jan/14 |
 
 # 4. Chú ý
